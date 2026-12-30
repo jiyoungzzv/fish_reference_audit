@@ -1,9 +1,7 @@
 # How Complete Should a Reference Be?<br>A Benchmark Audit for Fluorescence Spot Detection
 
-**NeurIPS 2026 · Evaluations and Datasets Track**
+**NeurIPS 2026**
 
-**Jiyeong Kong**<sup>1,3</sup> · **Pan-Gyun Jeong**<sup>2,3</sup> · **Kyung-Tae Kang**<sup>3,†</sup><br>
-<sup>1</sup> Korea University · <sup>2</sup> Hanyang University · <sup>3</sup> KITECH<br>
 
 [Paper](paper/How%20complete%20should%20a%20reference%20be%3F.pdf) · [NeurIPS poster](https://neurips.cc/virtual/2026/loc/sydney/poster/139218)
 
