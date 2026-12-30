@@ -1,6 +1,6 @@
 # How Complete Should a Reference Be?<br>A Benchmark Audit for Fluorescence Spot Detection
 
-**NeurIPS 2026**
+**NeurIPS 2026 · Track on Evaluations and Datasets**
 
 
 [Paper](paper/How%20complete%20should%20a%20reference%20be%3F.pdf) · [NeurIPS poster](https://neurips.cc/virtual/2026/loc/sydney/poster/139218)
