@@ -3,7 +3,7 @@
 **NeurIPS 2026 · Track on Evaluations and Datasets**
 
 
-[Paper](https://arxiv.org/abs/2612.21625) · [NeurIPS poster](https://neurips.cc/virtual/2026/loc/sydney/poster/139218)
+[Paper](https://arxiv.org/abs/2612.21625) · [Poster](https://neurips.cc/virtual/2026/loc/sydney/poster/139218)
 
 <br>
 
